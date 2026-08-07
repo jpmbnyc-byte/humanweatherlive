@@ -1,0 +1,23 @@
+{
+  "collection": {
+    "title": "Team Customs",
+    "handle": "team-customs",
+    "body_html": "<p>Custom team kits from No Parade F.C. Configure your name, number, and size on the standalone order page — then checkout through the No Parade store.</p><p><strong>Bayonne Bees — VESPERS 26</strong> is the first offering.</p>",
+    "published": true,
+    "sort_order": "manual",
+    "seo": {
+      "title": "Team Customs — No Parade F.C.",
+      "description": "Order custom team kits. Bayonne Bees VESPERS 26 and more."
+    },
+    "nav": {
+      "suggested_menu": "main",
+      "label": "Team Customs",
+      "position_hint": "After Kit Room / Seven Nations"
+    },
+    "storefront_entry": {
+      "standalone_page": "/team/bayonne-bees",
+      "shopify_page_handle": "bayonne-bees",
+      "shopify_page_note": "Optional Shopify page that deep-links or embeds the configurator CTA."
+    }
+  }
+}

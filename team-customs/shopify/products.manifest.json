@@ -1,0 +1,73 @@
+{
+  "collection_handle": "team-customs",
+  "tags": ["team-customs", "bayonne-bees", "vespers-26", "custom-kit", "final-sale"],
+  "shared": {
+    "vendor": "No Parade F.C.",
+    "product_type": "Team Kit",
+    "template_suffix": null,
+    "options": [{ "name": "Size", "values": ["2XS", "XS", "S", "M", "L", "XL", "2XL"] }],
+    "policy": {
+      "final_sale": true,
+      "note": "Custom kits are final sale. Name, number, and size must be confirmed at order."
+    },
+    "line_item_properties": [
+      "Team",
+      "Name",
+      "Number",
+      "Size",
+      "_ArtSpec",
+      "_Confirmed"
+    ]
+  },
+  "products": [
+    {
+      "key": "top",
+      "title": "Bayonne Bees — VESPERS 26 Jersey",
+      "handle": "bayonne-bees-vespers-26-jersey",
+      "body_html": "<p>Bayonne Bees VESPERS 26 jersey — Navy / Gold. Customize name and number on the standalone Team Customs order page.</p><p>Custom / final sale.</p>",
+      "price": "58.00",
+      "compare_at_price": null,
+      "sku_prefix": "BB-VES26-JERSEY",
+      "requires_shipping": true,
+      "taxable": true,
+      "variants_by_size": true,
+      "shopify_map_key": "topVariants"
+    },
+    {
+      "key": "bottom",
+      "title": "Bayonne Bees — VESPERS 26 Shorts",
+      "handle": "bayonne-bees-vespers-26-shorts",
+      "body_html": "<p>Bayonne Bees VESPERS 26 shorts — Navy / Gold. Pair with the jersey or order the full set.</p><p>Custom / final sale.</p>",
+      "price": "34.00",
+      "compare_at_price": null,
+      "sku_prefix": "BB-VES26-SHORTS",
+      "requires_shipping": true,
+      "taxable": true,
+      "variants_by_size": true,
+      "shopify_map_key": "bottomVariants"
+    },
+    {
+      "key": "set",
+      "title": "Bayonne Bees — VESPERS 26 Full Set",
+      "handle": "bayonne-bees-vespers-26-full-set",
+      "body_html": "<p>Bayonne Bees VESPERS 26 full set (jersey + shorts) — Navy / Gold. Best value for the complete kit.</p><p>Custom / final sale.</p>",
+      "price": "89.00",
+      "compare_at_price": null,
+      "sku_prefix": "BB-VES26-SET",
+      "requires_shipping": true,
+      "taxable": true,
+      "variants_by_size": true,
+      "shopify_map_key": "setVariants"
+    }
+  ],
+  "after_create": {
+    "steps": [
+      "Copy each size variant ID from Admin → Products → [product] → Variants",
+      "Paste into team-customs/src/config/bayonne-bees.ts under shopify.topVariants / bottomVariants / setVariants",
+      "Set kit status from 'closed' to 'live'",
+      "Add products to Team Customs collection",
+      "Link collection card / nav to standalone configurator URL",
+      "Place a test order and confirm line-item properties appear on the order"
+    ]
+  }
+}
