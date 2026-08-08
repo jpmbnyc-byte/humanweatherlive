@@ -1,0 +1,125 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * NO PARADE F.C. — restrained, ceremonial. Navy / gold / bone.
+ * All colors are oklch tokens. Never hardcode color utilities in components.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-bone: var(--bone);
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Barlow Condensed", system-ui, sans-serif;
+  --font-kit: "Bebas Neue", "Barlow Condensed", sans-serif;
+}
+
+:root {
+  --radius: 0.125rem;
+  --background: oklch(0.968 0.008 88);
+  --foreground: oklch(0.27 0.045 265);
+  --card: oklch(0.988 0.005 88);
+  --card-foreground: oklch(0.27 0.045 265);
+  --popover: oklch(0.988 0.005 88);
+  --popover-foreground: oklch(0.27 0.045 265);
+  --primary: oklch(0.29 0.052 264);
+  --primary-foreground: oklch(0.955 0.014 88);
+  --secondary: oklch(0.93 0.012 88);
+  --secondary-foreground: oklch(0.29 0.052 264);
+  --muted: oklch(0.94 0.009 88);
+  --muted-foreground: oklch(0.52 0.024 265);
+  --accent: oklch(0.78 0.076 82);
+  --accent-foreground: oklch(0.25 0.045 264);
+  --destructive: oklch(0.52 0.17 27);
+  --destructive-foreground: oklch(0.97 0.01 88);
+  --border: oklch(0.87 0.012 88);
+  --input: oklch(0.87 0.012 88);
+  --ring: oklch(0.78 0.076 82);
+  --gold: oklch(0.78 0.076 82);
+  --gold-foreground: oklch(0.25 0.045 264);
+  --bone: oklch(0.94 0.017 84);
+}
+
+.dark {
+  --background: oklch(0.24 0.04 264);
+  --foreground: oklch(0.95 0.014 88);
+  --card: oklch(0.29 0.045 264);
+  --card-foreground: oklch(0.95 0.014 88);
+  --popover: oklch(0.29 0.045 264);
+  --popover-foreground: oklch(0.95 0.014 88);
+  --primary: oklch(0.94 0.017 84);
+  --primary-foreground: oklch(0.24 0.04 264);
+  --secondary: oklch(0.33 0.042 264);
+  --secondary-foreground: oklch(0.95 0.014 88);
+  --muted: oklch(0.33 0.042 264);
+  --muted-foreground: oklch(0.72 0.026 265);
+  --accent: oklch(0.78 0.076 82);
+  --accent-foreground: oklch(0.24 0.04 264);
+  --destructive: oklch(0.62 0.17 27);
+  --destructive-foreground: oklch(0.97 0.01 88);
+  --border: oklch(1 0 0 / 14%);
+  --input: oklch(1 0 0 / 18%);
+  --ring: oklch(0.78 0.076 82);
+  --gold: oklch(0.78 0.076 82);
+  --gold-foreground: oklch(0.24 0.04 264);
+  --bone: oklch(0.94 0.017 84);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
+}
+
+@utility label-caps {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.6875rem;
+  line-height: 1.2;
+}
+
+@utility rule-gold {
+  border-bottom: 1px solid color-mix(in oklab, var(--gold) 55%, transparent);
+}
